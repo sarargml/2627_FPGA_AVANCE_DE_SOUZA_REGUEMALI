@@ -1,0 +1,20 @@
+Fitter Status : Successful - Wed Dec  2 22:44:48 2026
+Quartus Prime Version : 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+Revision Name : tp_nios_v
+Top-level Entity Name : tp_nios_v
+Family : Cyclone V
+Device : 5CSEBA6U23I7
+Timing Models : Final
+Logic utilization (in ALMs) : 2,345 / 41,910 ( 6 % )
+Total registers : 3169
+Total pins : 12 / 314 ( 4 % )
+Total virtual pins : 0
+Total block memory bits : 1,051,648 / 5,662,720 ( 19 % )
+Total RAM Blocks : 132 / 553 ( 24 % )
+Total DSP Blocks : 0 / 112 ( 0 % )
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 0 / 6 ( 0 % )
+Total DLLs : 0 / 4 ( 0 % )

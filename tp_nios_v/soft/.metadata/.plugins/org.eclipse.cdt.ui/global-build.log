@@ -1,0 +1,12 @@
+23:11:05 **** Incremental Build of configuration Default for project app ****
+"C:\\altera_lite\\24.1std\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 94%] Built target hal2_bsp
+[ 96%] Built target app.elf
+[ 97%] Built target create-objdump
+[ 98%] Reporting memory available for stack + heap in app.elf.
+[100%] Built target create-hex
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+app.elf
+ * 33.94 KB - Program size (code + initialized data).
+ * 88.20 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report

@@ -1,0 +1,7 @@
+config/app/cdt.launchMode=run
+config/app/cdt.toolChain.id=gcc-riscv32-c\:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc.exe
+config/app/cdt.toolChain.type=org.eclipse.cdt.build.gcc
+config/bsp/cdt.launchMode=run
+config/bsp/cdt.toolChain.id=gcc-riscv32-c\:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc.exe
+config/bsp/cdt.toolChain.type=org.eclipse.cdt.build.gcc
+eclipse.preferences.version=1

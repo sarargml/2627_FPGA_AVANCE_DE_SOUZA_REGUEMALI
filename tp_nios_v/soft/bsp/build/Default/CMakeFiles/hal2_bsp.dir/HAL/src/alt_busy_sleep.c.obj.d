@@ -1,0 +1,20 @@
+CMakeFiles/hal2_bsp.dir/HAL/src/alt_busy_sleep.c.obj: \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/src/alt_busy_sleep.c \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/limits.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/syslimits.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/limits.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/newlib.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_newlib_version.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/cdefs.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_default_types.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/syslimits.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/system.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/linker.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/alt_types.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/sys/alt_timestamp.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/intel_niosv.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/alt_types.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/io.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/priv/alt_busy_sleep.h
