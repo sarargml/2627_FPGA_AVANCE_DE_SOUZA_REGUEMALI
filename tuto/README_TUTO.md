@@ -76,10 +76,11 @@ débogueur, `juart-terminal` permet de lire la sortie du JTAG UART.
 
 L’affichage du message permet de vérifier que le processeur a exécuté l’application et que la communication avec le PC fonctionne.
 
-**<!-- Ajouter la capture du terminal. Sous l’image, noter le message
-réellement affiché et, si nécessaire, la manipulation qui a permis de le voir.
-![Message reçu dans juart-terminal](images/hello-world.png)
--->**
+<img width="1012" height="361" alt="image" src="https://github.com/user-attachments/assets/3535790b-221e-4270-860e-1e846eeed16c" />
+
+
+<img width="1397" height="150" alt="image" src="https://github.com/user-attachments/assets/6b7a0637-d114-4991-927a-b466071ed6f8" />
+
 
 ## 5. Commande des LED — Chenillard
 
@@ -92,11 +93,7 @@ L’écriture se fait avec `IOWR_ALTERA_AVALON_PIO_DATA`, en utilisant
 `PIO_0_BASE` comme adresse de base. Un appel à `usleep` introduit
 une temporisation entre deux écritures pour rendre le déplacement visible.
 
-**<!-- Ajouter deux photos successives, un GIF ou un lien vidéo montrant
-le déplacement. Indiquer les LED de départ et d’arrivée, le délai choisi
-et ce qui se passe en fin de séquence d’après votre code et votre essai.
-![Démonstration du chenillard](images/chenillard.gif)
--->**
+
 
 ## Conclusion
 
