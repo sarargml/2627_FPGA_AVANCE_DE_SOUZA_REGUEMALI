@@ -93,7 +93,7 @@ L’écriture se fait avec `IOWR_ALTERA_AVALON_PIO_DATA`, en utilisant
 `PIO_0_BASE` comme adresse de base. Un appel à `usleep` introduit
 une temporisation entre deux écritures pour rendre le déplacement visible.
 
-![Démonstration sur la carte FPGA](images/ezgif-1bdfa3a4fa262f1b.gif)
+![Démonstration sur la carte FPGA](images/IMG_4965-ezgif.com-video-to-gif-converter.gif)
 
 ## Conclusion
 
