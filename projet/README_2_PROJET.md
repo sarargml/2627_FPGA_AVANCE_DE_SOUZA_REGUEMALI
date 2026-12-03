@@ -1,9 +1,10 @@
 # TP FPGA avancé — Niveau à bulles et écran magique
 
-**ENSEA · 2ᵉ année**  
+DE SOUZA Luis Henrique
+REGUEMALI Sara
 
 
-[Rapport du tutoriel Nios V](../tuto/README.md) · [Énoncé du TP](https://github.com/lfiack/ENSEA_2A_FPGA_Public/blob/main/majeure/3-tp/fpga_adv_tp.md)
+[Rapport du tutoriel Nios V](../tuto/README.md) 
 
 ## Objectif
 
@@ -114,68 +115,7 @@ des LED pour chaque inclinaison et la LED observée à plat.**
 *Figure 3 — Déplacement de l’indication sur les LED lorsque la carte est inclinée.*
 -->
 
-## 3. Effacement du télécran par retournement
 
-### Détection dans le programme C
-
-Le programme examine **Z**, l’axe perpendiculaire à la carte. Il
-déclenche l’effacement lorsque cinq lectures consécutives passent
-sous `-128` (environ −0,5 g). La carte est ensuite considérée comme
-retournée jusqu’à ce que cinq lectures consécutives dépassent
-`+128` (environ +0,5 g). Ces deux seuils créent une hystérésis.
-
-La boucle attend `20 ms` entre les itérations, en plus du temps de
-lecture et de traitement. La confirmation du retournement prend donc
-de l’ordre d’un dixième de seconde. La transition vers l’état retourné
-appelle une seule fois `erase_screen`, qui envoie une impulsion
-d’environ 1 ms vers le télécran.
-
-```c
-static void erase_screen(void)
-{
-    IOWR_ALTERA_AVALON_PIO_DATA(PIO_1_BASE, 1);
-    usleep(1000);
-    IOWR_ALTERA_AVALON_PIO_DATA(PIO_1_BASE, 0);
-}
-```
-
-### Traitement dans le VHDL
-
-Dans `rtl/telecran/telecran.vhd`, le signal `i_clear` arrive du domaine
-à 50 MHz. Deux registres le resynchronisent sur l’horloge pixel à
-27 MHz. Un troisième conserve la valeur précédente pour détecter
-le front montant.
-
-```vhdl
-r_clear_meta <= i_clear;
-r_clear_sync <= r_clear_meta;
-r_clear_prev <= r_clear_sync;
-```
-
-Le front montant active `r_clear_active`. L’effacement prend alors
-la priorité sur le tracé. À chaque cycle pixel, le circuit écrit
-`0` à l’adresse `r_clear_address` et avance jusqu’à la dernière
-case du framebuffer. Pour **720 × 480 pixels**, cela représente
-345 600 écritures, soit environ **12,8 ms** à 27 MHz.
-
-Le bouton de l’encodeur gauche peut également déclencher l’effacement.
-Après le balayage, l’écriture du tracé reste suspendue jusqu’au premier
-déplacement du curseur. Cela évite de réinscrire immédiatement un point
-à l’endroit où le curseur se trouvait avant l’effacement.
-
-**<!-- Ajouter un GIF montrant le dessin avant le retournement,
-l’effacement, puis la reprise du tracé après déplacement du curseur.**
-
-![Effacement du télécran par retournement](images/effacement-retournement.gif)
-
-*Figure 4 — Effacement du dessin lors du retournement de la carte.*
--->
-
-## 4. Compilation et validation
-
-Le rapport de compilation Quartus indique un résultat **Successful**.
-L’implémentation utilise **3 035 ALM (7 %)**,
-**1 397 320 bits de mémoire embarquée (25 %)** et **une PLL sur six**.
 
 
 ## Conclusion
