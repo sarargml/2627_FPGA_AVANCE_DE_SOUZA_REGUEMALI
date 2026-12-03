@@ -107,8 +107,7 @@ de 0 à 9. À mesure que X augmente, l’indice augmente aussi. Lorsque
 le logiciel considère que la carte est retournée, il allume les dix
 LED pour signaler cet état.
 
-**<!-- Ajouter les observations sur carte, notamment le sens de déplacement
-des LED pour chaque inclinaison et la LED observée à plat.**
+
 
 ![Démonstration du niveau à bulles](images/IMG_4967-ezgif.com-video-to-gif-converter.gif)
 
