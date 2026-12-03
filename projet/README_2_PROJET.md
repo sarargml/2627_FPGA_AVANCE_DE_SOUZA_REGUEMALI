@@ -1,8 +1,7 @@
 # TP FPGA avancé — Niveau à bulles et écran magique
 
 **ENSEA · 2ᵉ année**  
-**Carte cible** — Cyclone V `5CSEBA6U23I7`  
-**Outils** — Quartus Prime Lite 24.1, Platform Designer et Ashling RiscFree
+
 
 [Rapport du tutoriel Nios V](../tuto/README.md) · [Énoncé du TP](https://github.com/lfiack/ENSEA_2A_FPGA_Public/blob/main/majeure/3-tp/fpga_adv_tp.md)
 
@@ -29,14 +28,13 @@ des lignes distinctes.
 | `pio_0` | Commande des dix LED | `0x0003_0040` |
 | `pio_1` | Demande d’effacement sur un bit | `0x0003_0060` |
 
-<!-- Ajouter la capture Platform Designer de l’étape I²C.
-La première capture montre l’ajout de i2c_0 avant intégration du PIO d’effacement.
-Les adresses de cette capture correspondent à la configuration intermédiaire.
 
-![Ajout du contrôleur I²C dans Platform Designer](images/platform-designer-i2c.png)
+
+<img width="1097" height="681" alt="image" src="https://github.com/user-attachments/assets/5effbe0e-65b1-4a18-905f-e482f3196bca" />
+
 
 *Figure 1 — Ajout du contrôleur I²C au système Nios V, avant l’intégration du PIO d’effacement.*
--->
+
 
 ### Raccordement I²C en VHDL
 
@@ -78,12 +76,11 @@ Les traces JTAG UART affichent les trois mesures tous les 25 relevés
 réussis. Si la FIFO d’émission est pleine, `log_msg` interrompt l’envoi
 afin que la boucle de mesure continue même sans terminal ouvert.
 
-<!-- Ajouter une capture du terminal avec DEVID et les mesures x, y, z.
+<img width="1546" height="726" alt="image" src="https://github.com/user-attachments/assets/5c0fb528-96f3-4e2a-8983-4a0ba0d293f5" />
 
-![Test de l’ADXL345 dans le terminal](images/test-adxl345.png)
 
 *Figure 2 — Lecture du registre DEVID et des trois axes de l’accéléromètre.*
--->
+
 
 ## 2. Niveau à bulles
 
@@ -109,8 +106,8 @@ de 0 à 9. À mesure que X augmente, l’indice augmente aussi. Lorsque
 le logiciel considère que la carte est retournée, il allume les dix
 LED pour signaler cet état.
 
-<!-- Ajouter les observations sur carte, notamment le sens de déplacement
-des LED pour chaque inclinaison et la LED observée à plat.
+**<!-- Ajouter les observations sur carte, notamment le sens de déplacement
+des LED pour chaque inclinaison et la LED observée à plat.**
 
 ![Démonstration du niveau à bulles](images/niveau-a-bulles.gif)
 
@@ -166,8 +163,8 @@ Après le balayage, l’écriture du tracé reste suspendue jusqu’au premier
 déplacement du curseur. Cela évite de réinscrire immédiatement un point
 à l’endroit où le curseur se trouvait avant l’effacement.
 
-<!-- Ajouter un GIF montrant le dessin avant le retournement,
-l’effacement, puis la reprise du tracé après déplacement du curseur.
+**<!-- Ajouter un GIF montrant le dessin avant le retournement,
+l’effacement, puis la reprise du tracé après déplacement du curseur.**
 
 ![Effacement du télécran par retournement](images/effacement-retournement.gif)
 
@@ -180,29 +177,6 @@ Le rapport de compilation Quartus indique un résultat **Successful**.
 L’implémentation utilise **3 035 ALM (7 %)**,
 **1 397 320 bits de mémoire embarquée (25 %)** et **une PLL sur six**.
 
-| Essai sur carte | Résultat attendu | Résultat observé |
-| --- | --- | --- |
-| Démarrer l’application et lire `DEVID` | Message d’identification avec `0xE5` | À compléter |
-| Incliner la carte dans les deux sens | Déplacement de la LED selon X | À compléter |
-| Retourner la carte avec un dessin affiché | Effacement après confirmation du retournement | À compléter |
-| Déplacer le curseur après l’effacement | Reprise du tracé sur le fond effacé | À compléter |
-
-### Fichiers principaux
-
-| Fichier dans le projet Quartus | Rôle |
-| --- | --- |
-| `synt/tp_nios_v.qpf` | Projet à ouvrir dans Quartus |
-| `synt/tp_nios_v.qsf` | Sources, FPGA cible et affectation des broches |
-| `sopc/nios.qsys` | Configuration du Nios V dans Platform Designer |
-| `soft/app/main.c` | Lecture de l’ADXL345, niveau et détection du retournement |
-| `rtl/tp_nios_v.vhd` | Raccordement du Nios V, du capteur et du télécran |
-| `rtl/telecran/telecran.vhd` | Gestion du tracé et balayage d’effacement |
-
-La configuration Platform Designer référence un fichier d’initialisation
-de mémoire par un chemin absolu propre au poste d’origine. Pour
-régénérer le système sur un autre poste, sélectionner le fichier
-`onchip_memory2_0.hex` issu de la compilation de l’application locale
-avant de relancer la génération HDL.
 
 ## Conclusion
 
@@ -212,4 +186,3 @@ reconnaît le retournement et envoie un ordre au télécran. La logique
 VHDL réalise ensuite l’effacement complet du dessin et réautorise le
 tracé lorsque le curseur se déplace.
 
-<!-- Compléter avec le bilan des essais réellement réalisés sur la carte. -->
