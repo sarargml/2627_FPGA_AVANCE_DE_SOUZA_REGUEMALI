@@ -36,6 +36,7 @@ des lignes distinctes.
 
 *Figure 1 — Ajout du contrôleur I²C au système Nios V, avant l’intégration du PIO d’effacement.*
 
+Les adresses visibles correspondent à cette configuration intermédiaire.
 
 ### Raccordement I²C en VHDL
 
