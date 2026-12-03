@@ -36,7 +36,7 @@ module nios_onchip_memory2_0 (
                              )
 ;
 
-  parameter INIT_FILE = "nios_onchip_memory2_0.hex";
+  parameter INIT_FILE = "C:/Users/thoma/Documents/Cours/ENSEA/Semestre_7/tp_nios_v/soft/app/build/Default/onchip_memory2_0.hex";
 
 
   output  [ 31: 0] readdata;

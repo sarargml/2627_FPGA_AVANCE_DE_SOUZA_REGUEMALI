@@ -1953,6 +1953,8 @@ CMakeFiles/hal2_bsp.dir/alt_sys_init.c.obj: C:/Users/luish/OneDrive/Documents/Gi
   C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/sys/alt_llist.h \
   C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/sys/alt_sys_init.h \
   C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/sys/alt_warning.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c_regs.h \
   C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_jtag_uart.h \
   C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_jtag_uart_fd.h \
   C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/linker.h \
@@ -1960,6 +1962,7 @@ CMakeFiles/hal2_bsp.dir/alt_sys_init.c.obj: C:/Users/luish/OneDrive/Documents/Gi
   C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
   C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_ansi.h \
   C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_newlib_version.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/errno.h \
   C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_default_types.h \
   C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_types.h \
   C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/ieeefp.h \
@@ -1970,10 +1973,57 @@ CMakeFiles/hal2_bsp.dir/alt_sys_init.c.obj: C:/Users/luish/OneDrive/Documents/Gi
   C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_types.h \
   C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/cdefs.h \
   C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/config.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/errno.h \
   C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h \
   C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/lock.h \
   C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/reent.h \
   C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/string.h
+
+CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj: C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_i2c.c \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/alt_types.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/intel_niosv.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/io.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/os/alt_flag.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/os/alt_sem.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/priv/alt_alarm.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/priv/alt_busy_sleep.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/priv/alt_dev_llist.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/priv/alt_no_error.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/sys/alt_alarm.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/sys/alt_dev.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/sys/alt_errno.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/sys/alt_irq.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/sys/alt_llist.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/sys/alt_stdio.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c_regs.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/linker.h \
+  C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/system.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdarg.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdint.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_ansi.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_newlib_version.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/alloca.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/errno.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_default_types.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_types.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/ieeefp.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/stdlib.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/newlib.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/stdint.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/stdio.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/stdlib.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_intsup.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_stdint.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_types.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/cdefs.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/config.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/errno.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/lock.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/reent.h \
+  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/stdio.h
 
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj: C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_fd.c \
   C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/alt_types.h \
@@ -2254,6 +2304,8 @@ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_
 
 C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_jtag_uart_fd.h:
 
+C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c.h:
+
 C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/intel_niosv_m.h:
 
 C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/src/intel_fpga_platform_api_niosv.c:
@@ -2367,6 +2419,8 @@ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_
 C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/src/alt_sbrk.c:
 
 C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/src/alt_ioctl.c:
+
+C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c_regs.h:
 
 C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/timespec.h:
 
@@ -2603,6 +2657,8 @@ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_
 C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/reent.h:
 
 C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/src/alt_fcntl.c:
+
+C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_i2c.c:
 
 C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/src/alt_fd_unlock.c:
 

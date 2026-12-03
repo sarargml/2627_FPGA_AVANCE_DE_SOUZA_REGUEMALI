@@ -2097,6 +2097,30 @@ alt_sys_init.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/hal2_bsp.dir/build.make CMakeFiles/hal2_bsp.dir/alt_sys_init.c.s
 .PHONY : alt_sys_init.c.s
 
+drivers/src/altera_avalon_i2c.obj: drivers/src/altera_avalon_i2c.c.obj
+.PHONY : drivers/src/altera_avalon_i2c.obj
+
+# target to build an object file
+drivers/src/altera_avalon_i2c.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hal2_bsp.dir/build.make CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj
+.PHONY : drivers/src/altera_avalon_i2c.c.obj
+
+drivers/src/altera_avalon_i2c.i: drivers/src/altera_avalon_i2c.c.i
+.PHONY : drivers/src/altera_avalon_i2c.i
+
+# target to preprocess a source file
+drivers/src/altera_avalon_i2c.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hal2_bsp.dir/build.make CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.i
+.PHONY : drivers/src/altera_avalon_i2c.c.i
+
+drivers/src/altera_avalon_i2c.s: drivers/src/altera_avalon_i2c.c.s
+.PHONY : drivers/src/altera_avalon_i2c.s
+
+# target to generate assembly for a file
+drivers/src/altera_avalon_i2c.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hal2_bsp.dir/build.make CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.s
+.PHONY : drivers/src/altera_avalon_i2c.c.s
+
 drivers/src/altera_avalon_jtag_uart_fd.obj: drivers/src/altera_avalon_jtag_uart_fd.c.obj
 .PHONY : drivers/src/altera_avalon_jtag_uart_fd.obj
 
@@ -2472,6 +2496,9 @@ help:
 	@echo "... alt_sys_init.obj"
 	@echo "... alt_sys_init.i"
 	@echo "... alt_sys_init.s"
+	@echo "... drivers/src/altera_avalon_i2c.obj"
+	@echo "... drivers/src/altera_avalon_i2c.i"
+	@echo "... drivers/src/altera_avalon_i2c.s"
 	@echo "... drivers/src/altera_avalon_jtag_uart_fd.obj"
 	@echo "... drivers/src/altera_avalon_jtag_uart_fd.i"
 	@echo "... drivers/src/altera_avalon_jtag_uart_fd.s"

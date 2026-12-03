@@ -1270,10 +1270,24 @@ CMakeFiles/hal2_bsp.dir/alt_sys_init.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/hal2_bsp.dir/alt_sys_init.c.s"
 	C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/alt_sys_init.c -o CMakeFiles/hal2_bsp.dir/alt_sys_init.c.s
 
+CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj: CMakeFiles/hal2_bsp.dir/flags.make
+CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj: C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_i2c.c
+CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj: CMakeFiles/hal2_bsp.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_87) "Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj"
+	C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj -MF CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj.d -o CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj -c C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_i2c.c
+
+CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.i"
+	C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_i2c.c > CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.i
+
+CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.s"
+	C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_i2c.c -o CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.s
+
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj: CMakeFiles/hal2_bsp.dir/flags.make
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj: C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_fd.c
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj: CMakeFiles/hal2_bsp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_87) "Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_88) "Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj"
 	C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj -MF CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj.d -o CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj -c C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_fd.c
 
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.i: cmake_force
@@ -1287,7 +1301,7 @@ CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.s: cmake_force
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj: CMakeFiles/hal2_bsp.dir/flags.make
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj: C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_init.c
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj: CMakeFiles/hal2_bsp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_88) "Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_89) "Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj"
 	C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj -MF CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj.d -o CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj -c C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_init.c
 
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.i: cmake_force
@@ -1301,7 +1315,7 @@ CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.s: cmake_forc
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj: CMakeFiles/hal2_bsp.dir/flags.make
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj: C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_ioctl.c
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj: CMakeFiles/hal2_bsp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_89) "Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_90) "Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj"
 	C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj -MF CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj.d -o CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj -c C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_ioctl.c
 
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.i: cmake_force
@@ -1315,7 +1329,7 @@ CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.s: cmake_for
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj: CMakeFiles/hal2_bsp.dir/flags.make
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj: C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_read.c
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj: CMakeFiles/hal2_bsp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_90) "Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_91) "Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj"
 	C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj -MF CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj.d -o CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj -c C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_read.c
 
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.i: cmake_force
@@ -1329,7 +1343,7 @@ CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.s: cmake_forc
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj: CMakeFiles/hal2_bsp.dir/flags.make
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj: C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_write.c
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj: CMakeFiles/hal2_bsp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_91) "Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_92) "Building C object CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj"
 	C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj -MF CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj.d -o CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj -c C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_write.c
 
 CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.i: cmake_force
@@ -1428,6 +1442,7 @@ hal2_bsp_OBJECTS = \
 "CMakeFiles/hal2_bsp.dir/HAL/src/intel_niosv_irq.c.obj" \
 "CMakeFiles/hal2_bsp.dir/HAL/src/mtimer.c.obj" \
 "CMakeFiles/hal2_bsp.dir/alt_sys_init.c.obj" \
+"CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj" \
 "CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj" \
 "CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj" \
 "CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj" \
@@ -1523,6 +1538,7 @@ libhal2_bsp.a: CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_platform_api_niosv.c.o
 libhal2_bsp.a: CMakeFiles/hal2_bsp.dir/HAL/src/intel_niosv_irq.c.obj
 libhal2_bsp.a: CMakeFiles/hal2_bsp.dir/HAL/src/mtimer.c.obj
 libhal2_bsp.a: CMakeFiles/hal2_bsp.dir/alt_sys_init.c.obj
+libhal2_bsp.a: CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_i2c.c.obj
 libhal2_bsp.a: CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj
 libhal2_bsp.a: CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj
 libhal2_bsp.a: CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj
@@ -1530,7 +1546,7 @@ libhal2_bsp.a: CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.
 libhal2_bsp.a: CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj
 libhal2_bsp.a: CMakeFiles/hal2_bsp.dir/build.make
 libhal2_bsp.a: CMakeFiles/hal2_bsp.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_92) "Linking C static library libhal2_bsp.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/build/Default/CMakeFiles --progress-num=$(CMAKE_PROGRESS_93) "Linking C static library libhal2_bsp.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/hal2_bsp.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/hal2_bsp.dir/link.txt --verbose=$(VERBOSE)
 

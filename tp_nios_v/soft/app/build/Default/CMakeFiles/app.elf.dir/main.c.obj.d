@@ -16,4 +16,34 @@ CMakeFiles/app.elf.dir/main.c.obj: \
  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_types.h \
  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_types.h \
  C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/lock.h \
- C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/stdio.h
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/stdio.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/unistd.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/unistd.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/types.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_stdint.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/endian.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_endian.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/select.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_sigset.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_timeval.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/timespec.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_timespec.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_pthreadtypes.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/sched.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/types.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/system.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/linker.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_pio_regs.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/io.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/alt_types.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/errno.h \
+ C:/altera_lite/24.1std/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/errno.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/sys/alt_dev.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/sys/alt_llist.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/alt_types.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/priv/alt_dev_llist.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_i2c_regs.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/os/alt_sem.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/priv/alt_no_error.h \
+ C:/Users/luish/OneDrive/Documents/GitHub/2727_FPGA_AVANCE_DE_SOUZA_REGUEMALI/tp_nios_v/soft/bsp/HAL/inc/os/alt_flag.h
