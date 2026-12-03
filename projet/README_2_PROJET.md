@@ -110,10 +110,10 @@ LED pour signaler cet état.
 **<!-- Ajouter les observations sur carte, notamment le sens de déplacement
 des LED pour chaque inclinaison et la LED observée à plat.**
 
-![Démonstration du niveau à bulles](images/niveau-a-bulles.gif)
+![Démonstration du niveau à bulles](images/IMG_4967-ezgif.com-video-to-gif-converter.gif)
 
 *Figure 3 — Déplacement de l’indication sur les LED lorsque la carte est inclinée.*
--->
+
 
 
 
