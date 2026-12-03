@@ -47,8 +47,7 @@ L’interface `i2c_serial` est exportée pour raccorder les lignes SDA et SCL
 
 ### Lecture des mesures en C
 
-La première vérification consiste à lire le registre d’identification
-`DEVID`, à l’adresse `0x00`. La valeur attendue est **`0xE5`**.
+La première vérification consiste à lire le registre à l’adresse `0x00`. La valeur attendue est **`0xE5`**.
 Cette lecture permet de vérifier que le Nios V communique avec l’ADXL345
 avant d’exploiter les mesures.
 
@@ -62,7 +61,6 @@ premier. On obtient ainsi les trois composantes `x`, `y` et `z`.
 et, si disponibles, les mesures x, y et z pour deux orientations de la carte.
 ***
 
-![Lecture du registre DEVID et des mesures de l’ADXL345](images/test-adxl345.png)
 
 *Figure 2 — Vérification de la communication I²C avec l’ADXL345.*
 -->
